@@ -1,4 +1,4 @@
-const VERSION = "v1";   // change this number every time you replace index.html, so installed apps update
+const VERSION = "v4";   // change this number every time you replace index.html, so installed apps update
 const CACHE = "er-optimizer-" + VERSION;
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png"];
 
