@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elden Ring Equipment Optimizer</title>
+<style>
+:root{--bg:#f6f1e7;--fg:#241d12;--card:#fffdf8;--mut:#7a6d58;--ac:#8a5a00;--acf:#fff;--bd:#d9ceb6;--bad:#b3261e;--ok:#2e7d32;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17130c;--fg:#efe6d2;--card:#221c11;--mut:#a89a7e;--ac:#e0b050;--acf:#1a1405;--bd:#3a3120;--bad:#ff8a80;--ok:#81c784}}
+:root[data-theme="dark"]{--bg:#17130c;--fg:#efe6d2;--card:#221c11;--mut:#a89a7e;--ac:#e0b050;--acf:#1a1405;--bd:#3a3120;--bad:#ff8a80;--ok:#81c784}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:0 12px 40px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;gap:6px;background:var(--card);margin:0 -12px 12px;padding:8px 12px;border-bottom:1px solid var(--bd);overflow-x:auto}
+nav button{flex:none}
+button{font:inherit;border:1px solid var(--bd);background:var(--card);color:var(--fg);border-radius:8px;padding:8px 10px;cursor:pointer}
+button.on,.pri{background:var(--ac);color:var(--acf);border-color:var(--ac)}
+input,select{font:inherit;width:100%;min-width:0;padding:8px;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--fg)}
+input[type=checkbox]{width:22px;height:22px;flex:none}
+h2,h3{margin:14px 0 6px}h2{font-size:18px}h3{font-size:15px;color:var(--ac)}
+.row{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--bd)}
+.g{flex:1;min-width:0;display:flex;flex-direction:column}
+small,.m{color:var(--mut);font-size:12px}small.ok{color:var(--ok)}small.bad,.bad{color:var(--bad)}
+.g8{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.bar{display:flex;gap:6px;margin:6px 0;flex-wrap:wrap}.bar>*{flex:1 1 40%}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px 12px;margin:10px 0}
+label.sm{display:flex;align-items:center;gap:4px;font-size:12px;color:var(--mut);flex:none}
+table{border-collapse:collapse;width:100%;font-size:13px}td,th{padding:3px 6px;border-bottom:1px solid var(--bd);text-align:right}td:first-child,th:first-child{text-align:left}
+.sec{display:none}.sec.on{display:block}
+</style></head><body>
+<nav><button id="t0" class="on" onclick="tab(0)">Character</button><button id="t1" onclick="tab(1)">Inventory</button><button id="t2" onclick="tab(2)">Equipment</button><button id="t3" onclick="tab(3)">Optimize</button><button id="t4" onclick="tab(4)">Upgrades</button></nav>
+
+<div class="sec on" id="s0"><h2>Attributes</h2>
+ <div class="card"><div class="g8" id="attrs"></div><p class="m">Enter your base attributes. Equipment bonuses are added automatically.</p></div>
+ <div class="card"><h3>Boosts</h3><small>Great Rune in use (only one can be active)</small>
+  <select id="gr" onchange="S.gr=this.value;save();cOut()"><option value="">None</option><option value="godrick">Godrick’s Great Rune (+5 to all attributes)</option><option value="radahn">Radahn’s Great Rune (+15% HP, FP and Stamina)</option><option value="morgott">Morgott’s Great Rune (+25% HP)</option></select>
+  <p class="m">Knot Crystal Tears in the Flask of Wondrous Physick (up to two at a time, +10 to the attribute for 3 minutes)</p>
+  <div id="kts" class="bar"></div></div>
+ <div id="cout"></div></div>
+
+<div class="sec" id="s1"><h2>Inventory</h2>
+ <small>Tick everything you have found. The database is built in.</small>
+ <div class="bar"><input id="q" placeholder="Search name, type or set" oninput="S.q=this.value;save();rInv()">
+  <select id="cat" onchange="S.cat=this.value;save();rInv()"></select>
+  <select id="set" onchange="S.set=this.value;save();rInv()"></select>
+  <select id="sb" onchange="S.sb=this.value;save();rInv()"><option value="n">Sort by name</option><option value="w">Sort by weight</option><option value="p">Sort by poise</option><option value="g">Sort by Guard Boost</option><option value="q0">Sort by STR requirement</option><option value="q1">Sort by DEX requirement</option><option value="q2">Sort by INT requirement</option><option value="q3">Sort by FAI requirement</option><option value="q4">Sort by ARC requirement</option></select>
+  <button onclick="S.sd*=-1;save();rInv()" id="sdb"></button>
+  <select id="fs" onchange="S.fs=this.value;save();rInv()"><option value="all">All items</option><option value="found">Found only</option><option value="not">Not found only</option></select><select id="fi" onchange="S.fi=this.value;save();rInv()"><option value="any">Where to get: any</option><option value="yes">With where-to-get info</option><option value="no">Without where-to-get info</option></select></div>
+ <div class="bar"><button onclick="tickAll(true)">Tick all matching</button><button onclick="tickAll(false)">Untick all matching</button></div>
+ <small id="icount"></small><div id="ilist"></div></div>
+
+<div class="sec" id="s2"><h2>Equipment</h2>
+ <small>Choose from the items you have found. Two-handing counts STR ×1.5 (rounded down). Each hand has 3 slots, as in the game.</small>
+ <label class="sm"><input type="checkbox" id="ao" onchange="S.ao=this.checked;save();rEq()"> Show all Ashes of War (ignore found and compatibility)</label>
+ <div id="eqx"></div></div>
+
+<div class="sec" id="s3"><h2>Optimize armor</h2>
+ <div class="card"><small>Roll type</small>
+  <select id="roll" onchange="S.roll=+this.value;save()"><option value="0.3">Fast roll (up to 30%)</option><option value="0.7">Medium roll (up to 70%)</option><option value="1">Fat roll (up to 100%)</option></select>
+  <small>Goal</small>
+  <select id="mode" onchange="modeUI()"><option value="type">One damage type</option><option value="phys">Average of physical damage types</option><option value="status">One status resistance</option><option value="poise">Poise</option></select>
+  <div id="dtw"><small>Damage type</small><select id="dt"></select></div>
+  <div id="rsw"><small>Status resistance</small><select id="rs"></select></div>
+  <small>Poise weight (0 = ignore; 1 ≈ each poise point counts like 1% negation)</small><input id="pw" type="number" step="0.1" value="0">
+  <p class="m" id="bud"></p><button class="pri" style="width:100%" onclick="run()">Find best combination</button></div>
+ <div id="res"></div></div>
+<div class="sec" id="s4"><h2>Weapon upgrades</h2>
+ <small>Damage at each upgrade level and affinity, using your current attributes from the Character tab.</small>
+ <div class="card"><input id="uq" placeholder="Search weapon or shield" oninput="uFilter()">
+  <select id="uw" onchange="U.w=+this.value;U.a=null;U.l=null;rUp()"></select>
+  <div class="bar"><select id="ua" onchange="U.a=+this.value;U.l=null;rUp()"></select><select id="ul" onchange="U.l=+this.value;rUp()"></select>
+  <label class="sm"><input type="checkbox" id="u2" onchange="U.th=this.checked;rUp()">2H</label></div></div>
+ <div id="uout"></div></div>
+
+<script>
+const DB=/*DB*/;
+const KN={head:"Helmet",chest:"Chest armor",arms:"Gauntlets",legs:"Leg armor",weapon:"Weapon",shield:"Shield",talisman:"Talisman",ash:"Ash of War"};
+const SK=["head","chest","arms","legs"],DT=["Physical","Strike","Slash","Pierce","Magic","Fire","Lightning","Holy"],RS=["Immunity","Robustness","Focus","Vitality"],AT=["STR","DEX","INT","FAI","ARC"];
+const AN=["VIG","MIN","END","STR","DEX","INT","FAI","ARC"],ANF={VIG:"Vigor",MIN:"Mind",END:"Endurance",STR:"Strength",DEX:"Dexterity",INT:"Intelligence",FAI:"Faith",ARC:"Arcane"};
+const TB=/*TB*/,WCX=/*WC*/,WT=/*WT*/;
+const M={};DB.forEach(x=>{x.id=x.k+"|"+x.n;M[x.id]=x});
+let S={fs:"all",fi:"any",gr:"",kt:[],wa:{},seed:0,own:{},att:{VIG:10,MIN:10,END:10,STR:10,DEX:10,INT:10,FAI:10,ARC:10},roll:0.7,eq:{rh:[null,null,null],lh:[null,null,null],head:null,chest:null,arms:null,legs:null,tal:[null,null,null,null]},th:{},q:"",cat:"all",set:"all",sb:"n",sd:1,oo:false,mode:"type",dt:0,rs:0,pw:0};
+try{Object.assign(S,JSON.parse(localStorage.getItem("erao3")))}catch(e){}
+if(!S.seed){S.own["head|Knight Helm"]=1;S.seed=1}
+const $=id=>document.getElementById(id),save=()=>{try{localStorage.setItem("erao3",JSON.stringify(S))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const byn=(a,b)=>a.n.localeCompare(b.n);
+function tab(i){for(let k=0;k<5;k++){$("s"+k).classList.toggle("on",k==i);$("t"+k).classList.toggle("on",k==i)}if(i==0)rChar();if(i==1)rInv();if(i==2)rEq();if(i==3){$("roll").value=S.roll;budTxt()}if(i==4)uFilter()}
+
+const slots=()=>[...S.eq.rh,...S.eq.lh,S.eq.head,S.eq.chest,S.eq.arms,S.eq.legs,...S.eq.tal];
+const eqi=()=>slots().map(k=>M[k]).filter(Boolean);
+function att(){const b={};eqi().forEach(x=>{for(const a in x.ab||{})b[a]=(b[a]||0)+x.ab[a]});if(S.gr=="godrick")AN.forEach(a=>b[a]=(b[a]||0)+5);S.kt.forEach(a=>b[a]=(b[a]||0)+10);const t={};AN.forEach(a=>t[a]=Math.min(99,(+S.att[a]||0)+(b[a]||0)));return{b,t}}
+const curve=e=>TB.el[Math.min(99,Math.max(8,Math.round(e)))-1];
+const GRP={radahn:{hp:15,fp:15,sta:15},morgott:{hp:25}};
+const stt=(tb,lv,k)=>{const v=tb[Math.min(99,Math.max(1,lv))-1],p=eqi().reduce((s,x)=>s+(x[k]||0),0)+((GRP[S.gr]||{})[k]||0);return{v,p,t:Math.round(v*(1+p/100))}};
+function load(skipArmor){const E=eqi().filter(x=>!(skipArmor&&SK.includes(x.k))),lb=eqi().reduce((s,x)=>s+(x.lb||0),0);return{max:curve(att().t.END)*(1+lb/100),used:E.reduce((s,x)=>s+(x.w||0),0),lb}}
+function miss(x,th){const A=att().t,v=[A.STR,A.DEX,A.INT,A.FAI,A.ARC];if(th)v[0]=Math.floor(v[0]*1.5);return x.q.map((q,i)=>q>v[i]?AT[i]+" "+q+" (you "+v[i]+")":"").filter(Boolean)}
+function badge(x,th){if(x.k!="weapon"&&x.k!="shield")return"";const m=miss(x,th);return m.length?`<small class="bad">✗ Cannot equip. Needs ${m.join(", ")}</small>`:`<small class="ok">✓ You can equip this${th?" (two-handed)":""}</small>`}
+const reqT=x=>{const r=x.q.map((q,i)=>q?AT[i]+" "+q:"").filter(Boolean);return r.length?" · Req "+r.join("/"):""};
+
+const STAT=["str","dex","int","fai","arc"],AFF={"-1":"Unique",0:"Standard",1:"Heavy",2:"Keen",3:"Quality",4:"Fire",5:"Flame Art",6:"Lightning",7:"Sacred",8:"Magic",9:"Cold",10:"Poison",11:"Blood",12:"Occult"};
+function cv(P,v){if(!P)return 0;if(v<=P[0][0])return P[0][1];for(let i=1;i<P.length;i++){const[a,b]=P[i-1],[m,g,j]=P[i];if(v<=m){let r=(v-a)/(m-a);r=j>0?Math.pow(r,j):1-Math.pow(1-r,-j);return b+(g-b)*r}}return P[P.length-1][1]}
+function wsel(x,sl){const E=WCX[x.ix];if(!E)return null;const w=S.wa[sl]||{},ash=w.ash&&M[w.ash],af=ash&&E.some(z=>z[0]==ash.af)?ash.af:w.af,e=E.find(z=>z[0]==af)||E.find(z=>z[0]==0)||E[0],rt=WT.rf[e[3]],max=rt?rt.length-1:0;return{e,E,max,ash,up:Math.min(w.up==null?max:w.up,max)}}
+function calc(x,sl,th){const o=wsel(x,sl);if(!o||!WT.rf[o.e[3]])return null;const A=att().t,V={str:A.STR,dex:A.DEX,int:A.INT,fai:A.FAI,arc:A.ARC};if(th)V.str=Math.floor(V.str*1.5);
+ const lv=WT.rf[o.e[3]][o.up],ok=!miss(x,th).length,aec=WT.aec[o.e[4]]||{},sc={};o.e[2].forEach(([s,c])=>{sc[s]=c*lv[5+STAT.indexOf(s)]});
+ const ar=[0,0,0,0,0];o.e[1].forEach(([t,v])=>{const b=v*lv[t];let bo=0;if(ok)(aec[t]||[]).forEach(s=>{if(sc[s])bo+=b*sc[s]*cv(WT.cg[o.e[5][t]||0],V[s])});ar[t]=ok?b+bo:b*0.6});
+ const L=STAT.map(s=>{const c=sc[s];if(!c)return"";const T=WT.tiers.find(t=>c>=t[0]);return T?s.toUpperCase()+" "+T[1]:""}).filter(Boolean).join(" · ");
+ return{ar,tot:ar.reduce((a,b)=>a+b,0),L,o,ok}}
+const offT=o=>{const c=calc(o.x,o.sl,o.th);if(!c)return`<small>Attack ${o.x.a||"–"}</small>`;const n=["Phy","Mag","Fire","Light","Holy"];return`<small><b>AR ${Math.floor(c.tot)}</b> · ${c.ar.map((v,i)=>v>=1?n[i]+" "+Math.floor(v):"").filter(Boolean).join(" · ")} · ${AFF[c.o.e[0]]} +${c.o.up}${c.ok?"":" · requirements not met"}</small><small>Scaling ${c.L||"–"}${o.x.c?" · Crit "+o.x.c:""}</small>${c.o.ash?`<small>Ash of War: ${esc(c.o.ash.n)}</small>`:""}`};
+function wset(sl,f,v){const w=S.wa[sl]=S.wa[sl]||{};w[f]=+v;if(f=="af"){delete w.up;delete w.ash}save();rEq()}
+function wash(sl,v){const w=S.wa[sl]=S.wa[sl]||{};if(v==="")delete w.ash;else{w.ash=DB[+v].id;delete w.up}save();rEq()}
+function ashOpts(x,sl){const w=S.wa[sl]||{},all=S.ao;return'<option value="">Ash of War: default skill</option>'+DB.filter(a=>a.k=="ash"&&(all||(S.own[a.id]&&a.cp.includes(x.t)))).sort(byn).map(a=>`<option value="${a.ix}" ${a.id==w.ash?"selected":""}>${esc(a.n)} (${AFF[a.af]})</option>`).join("")}
+const U={w:null,a:null,l:null,th:false};
+function calcE(x,e,up,th){const rt=WT.rf[e[3]];if(!rt)return null;const A=att().t,V={str:A.STR,dex:A.DEX,int:A.INT,fai:A.FAI,arc:A.ARC};if(th)V.str=Math.floor(V.str*1.5);
+ const lv=rt[Math.min(up,rt.length-1)],ok=!miss(x,th).length,aec=WT.aec[e[4]]||{},sc={};e[2].forEach(([s,c])=>{sc[s]=c*lv[5+STAT.indexOf(s)]});
+ const ar=[0,0,0,0,0];e[1].forEach(([t,v])=>{const b=v*lv[t];let bo=0;if(ok)(aec[t]||[]).forEach(s=>{if(sc[s])bo+=b*sc[s]*cv(WT.cg[e[5][t]||0],V[s])});ar[t]=ok?b+bo:b*0.6});
+ const L=STAT.map(s=>{const c=sc[s];if(!c)return"";const T=WT.tiers.find(t=>c>=t[0]);return T?s.toUpperCase()+" "+T[1]:""}).filter(Boolean).join(" · ");
+ return{ar,tot:ar.reduce((a,b)=>a+b,0),L,ok}}
+function uFilter(){const q=$("uq").value.toLowerCase(),L=DB.filter(x=>WCX[x.ix]&&(!q||x.n.toLowerCase().includes(q))).sort(byn);
+ $("uw").innerHTML=L.slice(0,300).map(x=>`<option value="${x.ix}">${esc(x.n)}</option>`).join("");
+ if(L.length){if(U.w==null||!L.some(x=>x.ix==U.w)){U.w=L[0].ix;U.a=null;U.l=null}$("uw").value=U.w}
+ rUp()}
+const stone=(l,m)=>!l?"–":m==10?(l==10?"Somber Ancient Dragon Smithing Stone":"Somber Smithing Stone ["+l+"]"):(l==25?"Ancient Dragon Smithing Stone":"Smithing Stone ["+Math.ceil(l/3)+"]");
+function rUp(){if(U.w==null)return;const x=DB[U.w],E=WCX[x.ix]||[];if(!E.length)return;
+ if(U.a==null||!E.some(z=>z[0]==U.a))U.a=(E.find(z=>z[0]==0)||E[0])[0];
+ const e=E.find(z=>z[0]==U.a),max=WT.rf[e[3]].length-1;if(U.l==null||U.l>max)U.l=max;
+ $("ua").innerHTML=E.map(z=>`<option value="${z[0]}" ${z[0]==U.a?"selected":""}>${AFF[z[0]]}</option>`).join("");
+ $("ul").innerHTML=Array.from({length:max+1},(_,i)=>`<option value="${i}" ${i==U.l?"selected":""}>+${i}</option>`).join("");$("u2").checked=U.th;
+ const nm=(z,l)=>(z[0]>0?AFF[z[0]]+" ":"")+x.n+" +"+l,N5=["Phy","Mag","Fire","Light","Holy"],cell=c=>c.ar.map(v=>`<td>${v>=1?Math.floor(v):"–"}</td>`).join(""),hd=(f,s)=>`<tr><th>${f}</th><th>AR</th>${N5.map(n=>`<th>${n}</th>`).join("")}<th style="text-align:left">Scaling</th>${s?'<th style="text-align:left">Stone to reach it</th>':""}</tr>`;
+ let prev=null;const rows=Array.from({length:max+1},(_,l)=>{const c=calcE(x,e,l,U.th),mk=prev!==null&&c.L!=prev?" ◂":"";prev=c.L;return`<tr><td>+${l}</td><td><b>${Math.floor(c.tot)}</b></td>${cell(c)}<td style="text-align:left">${c.L||"–"}${mk}</td><td style="text-align:left">${stone(l,max)}</td></tr>`}).join("");
+ const cmp=E.map(z=>{const l=Math.min(U.l,WT.rf[z[3]].length-1),c=calcE(x,z,l,U.th);return`<tr><td style="text-align:left">${esc(nm(z,l))}</td><td><b>${Math.floor(c.tot)}</b></td>${cell(c)}<td style="text-align:left">${c.L||"–"}</td></tr>`}).join("");
+ const ok=calcE(x,e,U.l,U.th).ok;
+ $("uout").innerHTML=`<div class="card"><h3>${esc(nm(e,U.l))}</h3>${ok?"":'<p class="bad">Requirements not met with your attributes: attack is reduced and scaling is not applied.</p>'}<small>Upgrade path (${esc(AFF[e[0]])}). ◂ marks a change in scaling grade.</small><div style="overflow-x:auto"><table>${hd("Level",1)}${rows}</table></div></div><div class="card"><h3>Affinities at +${U.l}</h3><small>The affinity changes the weapon name, damage types and scaling.</small><div style="overflow-x:auto"><table>${hd("Name")}${cmp}</table></div></div>`}
+/* Character */
+function rChar(){
+ $("attrs").innerHTML=AN.map(a=>`<div><small>${ANF[a]}</small><input type="number" min="1" max="99" value="${S.att[a]}" oninput="S.att['${a}']=+this.value||0;save();cOut()"></div>`).join("");rBoost();cOut()}
+function tg(a,v){if(v){if(!S.kt.includes(a))S.kt.push(a);if(S.kt.length>2)S.kt.shift()}else S.kt=S.kt.filter(x=>x!=a);save();rBoost();cOut()}
+function rBoost(){$("gr").value=S.gr||"";$("kts").innerHTML=["STR","DEX","INT","FAI"].map(a=>`<label class="sm"><input type="checkbox" ${S.kt.includes(a)?"checked":""} onchange="tg('${a}',this.checked)">${ANF[a]}-knot</label>`).join("")}
+function cOut(){
+ const A=att(),L=load(),pct=L.used/L.max*100,roll=pct<30?"Light":pct<70?"Medium":pct<100?"Heavy":"Overloaded";
+ const E=eqi(),arm=E.filter(x=>SK.includes(x.k));
+ const neg=DT.map((n,i)=>(1-arm.reduce((a,x)=>a*(1-x.d[i]/100),1))*100),rs=RS.map((n,i)=>arm.reduce((a,x)=>a+x.r[i],0)),po=arm.reduce((a,x)=>a+x.p,0);
+ let h=`<div class="card"><h3>Attributes (with equipment)</h3><table><tr><th></th><th>Base</th><th>Bonus</th><th>Total</th></tr>${AN.map(a=>`<tr><td>${ANF[a]}</td><td>${S.att[a]}</td><td>${A.b[a]?"+"+A.b[a]:"–"}</td><td><b>${A.t[a]}</b></td></tr>`).join("")}</table><small>Bonuses come from equipped armor and talismans, the Great Rune and the Crystal Tears above. Two-handing adds STR ×1.5 only for the weapon held with both hands.</small></div>`;
+ const H=stt(TB.hp,A.t.VIG,"hp"),F=stt(TB.fp,A.t.MIN,"fp"),T=stt(TB.st,A.t.END,"sta"),lvl=AN.reduce((s,a)=>s+(+S.att[a]||0),0)-79;
+ h+=`<div class="card"><h3>HP, FP and Stamina</h3><table><tr><th></th><th>Base</th><th>Equipment</th><th>Total</th></tr>${[["HP",H],["FP",F],["Stamina",T]].map(([n,o])=>`<tr><td>${n}</td><td>${o.v}</td><td>${o.p?(o.p>0?"+":"")+o.p+"%":"–"}</td><td><b>${o.t}</b></td></tr>`).join("")}</table><small>Level (estimated): ${lvl}. Base values come from the attribute total (with equipment bonuses). Equipment percentages are added together. FP above Mind 40 and Stamina above Endurance 40 are interpolated between known points.</small></div>`;
+ h+=`<div class="card"><h3>Equip load</h3><p>Max <b>${L.max.toFixed(1)}</b> (Endurance ${A.t.END}${L.lb?`, +${L.lb}% from equipment`:""}) · carried <b>${L.used.toFixed(1)}</b> · <b>${pct.toFixed(1)}%</b> · ${roll} roll</p><small>Equip load depends on Endurance, not Vigor. Values between the known table points are interpolated.</small></div>`;
+ const names=[["Right hand",S.eq.rh],["Left hand",S.eq.lh]].map(([t,l])=>`<tr><td>${t}</td><td></td></tr>`+l.map((k,i)=>`<tr><td>${t[0]}${i+1}${S.th[(t[0]=="R"?"rh":"lh")+i]&&M[k]?" 2H":""}</td><td>${M[k]?esc(M[k].n):"—"}</td></tr>`).join("")).join("");
+ h+=`<div class="card"><h3>Equipped items</h3><table>${names}${SK.map(k=>`<tr><td>${KN[k]}</td><td>${S.eq[k]&&M[S.eq[k]]?esc(M[S.eq[k]].n):"—"}</td></tr>`).join("")}${S.eq.tal.map((k,i)=>`<tr><td>Talisman ${i+1}</td><td>${M[k]?esc(M[k].n):"—"}</td></tr>`).join("")}</table></div>`;
+ h+=`<div class="card"><h3>Defense (armor)</h3><table>${DT.map((n,i)=>`<tr><td>${n} negation</td><td>${neg[i].toFixed(1)}%</td></tr>`).join("")}${RS.map((n,i)=>`<tr><td>${n} (armor)</td><td>${rs[i]}</td></tr>`).join("")}<tr><td>Poise</td><td>${po.toFixed(1)}</td></tr></table><small>Negation is combined piece by piece. Defense gained from attributes and level is not included: no verified formulas.</small></div>`;
+ const hands=[["rh","R"],["lh","L"]].flatMap(([g,t])=>S.eq[g].map((k,i)=>M[k]?{x:M[k],th:!!S.th[g+i],s:t+(i+1),sl:g+i}:null)).filter(Boolean);
+ h+=`<div class="card"><h3>Offense (weapons and shields)</h3>${hands.length?hands.map(o=>`<div class="row"><div class="g"><b>${esc(o.x.n)}</b><small>${o.s}${o.th?" · 2H":""} · ${esc(o.x.t)}</small>${offT(o)}${o.x.sk&&!(S.wa[o.sl]||{}).ash?`<small>Skill: ${esc(o.x.sk)}</small>`:""}${badge(o.x,o.th)}</div></div>`).join(""):'<p class="m">No weapons equipped.</p>'}<small>Attack rating comes from the game parameter tables: upgrade level, affinity, your attributes and two-handing. Status buildup is not included. Choose affinity and upgrade in the Equipment tab.</small></div>`;
+ $("cout").innerHTML=h}
+
+/* Inventory */
+const sts=x=>Array.isArray(x.st)?x.st:x.st?[x.st]:[];
+const SETS=[...new Set(DB.flatMap(sts))].sort((a,b)=>(a=="Uncategorized")-(b=="Uncategorized")||a.localeCompare(b));
+function cats(){const g=k=>[...new Set(DB.filter(x=>x.k==k).map(x=>x.t))].sort(),o=(v,t)=>`<option value="${esc(v)}">${esc(t)}</option>`;
+ let h=o("all","All categories")+SK.map(k=>o("k:"+k,KN[k])).join("")+o("k:talisman","Talismans")+o("k:ash","Ashes of War");
+ h+='<optgroup label="Weapons">'+o("k:weapon","All weapons")+g("weapon").map(t=>o("t:"+t,t)).join("")+'</optgroup><optgroup label="Shields">'+o("k:shield","All shields")+g("shield").map(t=>o("t:"+t,t)).join("")+"</optgroup>";
+ $("cat").innerHTML=h;$("set").innerHTML=o("all","All sets")+SETS.map(s=>o(s,s)).join("")}
+const kf=x=>S.sb=="w"?x.w:S.sb=="p"?(x.p||0):S.sb=="g"?(x.gb||0):S.sb[0]=="q"?(x.q[+S.sb[1]]||0):0;
+function vis(){const q=S.q.toLowerCase();return DB.filter(x=>(S.cat=="all"||S.cat=="k:"+x.k||S.cat=="t:"+x.t)&&(S.set=="all"||sts(x).includes(S.set))&&(S.fs=="all"||(S.fs=="found")==!!S.own[x.id])&&(S.fi=="any"||(S.fi=="yes")==!!x.l)&&(!q||(x.n+" "+x.t+" "+sts(x).join(" ")).toLowerCase().includes(q))).sort((a,b)=>(kf(a)-kf(b))*S.sd||byn(a,b)*S.sd)}
+function tickAll(v){vis().forEach(x=>{if(v)S.own[x.id]=1;else delete S.own[x.id]});save();rInv()}
+function own(i,v){if(v)S.own[DB[i].id]=1;else delete S.own[DB[i].id];save();$("icount").textContent=cnt()}
+const cnt=()=>Object.keys(S.own).filter(k=>M[k]).length+" found of "+DB.length;
+function rInv(){const L=vis();$("sdb").textContent=S.sd>0?"Ascending ↑":"Descending ↓";$("sb").value=S.sb;$("cat").value=S.cat;$("set").value=S.set;$("fs").value=S.fs;$("fi").value=S.fi;$("q").value=S.q;
+ $("icount").textContent=L.length+" matching · "+cnt();
+ $("ilist").innerHTML=L.slice(0,300).map(x=>`<div class="row"><input type="checkbox" ${S.own[x.id]?"checked":""} onchange="own(${x.ix},this.checked)"><div class="g"><b>${esc(x.n)}</b><small>${esc(x.t)}${x.st?" · "+esc(sts(x).join(" / ")):""} · ${esc(x.g)}${x.k=="ash"?"":" · "+x.w+" wt"}${x.a?" · "+esc(x.a):""}${SK.includes(x.k)?" · Phy "+x.d[0]+" · Poise "+x.p:""}${reqT(x)}${x.lb?" · +"+x.lb+"% equip load":""}</small>${badge(x,false)}${x.e?`<small>${esc(x.e)}</small>`:""}${x.av?`<small>Usable on: ${esc(x.av)}</small>`:""}${x.l?`<details><summary><small>Where to get</small></summary><small>${esc(x.l)}</small></details>`:""}</div></div>`).join("")+(L.length>300?'<p class="m">Showing the first 300. Use search or filters.</p>':"")||'<p class="m">No items match.</p>'}
+
+/* Equipment */
+function opts(kinds,cur){return '<option value="">— empty —</option>'+DB.filter(x=>kinds.includes(x.k)&&S.own[x.id]).sort(byn).map(x=>`<option value="${x.ix}" ${x.id==cur?"selected":""}>${esc(x.n)}</option>`).join("")}
+function setEq(g,i,v){const k=v===""?null:DB[+v].id;if(i==null)S.eq[g]=k;else S.eq[g][i]=k;save();rEq()}
+function wui(x,sl){const o=wsel(x,sl);if(!o)return"";const c=calc(x,sl,!!S.th[sl]);return`<div class="bar"><select onchange="wset('${sl}','af',this.value)">${o.E.map(z=>`<option value="${z[0]}" ${z[0]==o.e[0]?"selected":""}>${AFF[z[0]]}</option>`).join("")}</select><select onchange="wset('${sl}','up',this.value)">${Array.from({length:o.max+1},(_,u)=>`<option value="${u}" ${u==o.up?"selected":""}>+${u}</option>`).join("")}</select></div>${c?`<small><b>AR ${Math.floor(c.tot)}</b></small>`:""}${o.E.length==1&&o.E[0][0]==-1?"":`<select onchange="wash('${sl}',this.value)">${ashOpts(x,sl)}</select>`}${o.ash?`<small>${esc(o.ash.n)}: ${esc(o.ash.e)}</small>`:""}`}
+function rEq(){$("ao").checked=!!S.ao;const H=["weapon","shield"];
+ const hand=(t,g)=>`<h3>${t} (3 slots)</h3>`+S.eq[g].map((k,i)=>`<div class="row"><div class="g"><select onchange="setEq('${g}',${i},this.value)">${opts(H,k)}</select>${M[k]?badge(M[k],!!S.th[g+i])+`<small>${M[k].w} wt</small>`+wui(M[k],g+i):""}</div><label class="sm"><input type="checkbox" ${S.th[g+i]?"checked":""} onchange="S.th['${g+i}']=this.checked;save();rEq()">2H</label></div>`).join("");
+ const one=(t,g,kinds)=>`<div class="row"><div class="g"><small>${t}</small><select onchange="setEq('${g}',null,this.value)">${opts(kinds,S[g]||S.eq[g])}</select></div></div>`;
+ $("eqx").innerHTML=hand("Right hand","rh")+hand("Left hand","lh")+"<h3>Armor</h3>"+SK.map(k=>one(KN[k],k,[k])).join("")+"<h3>Talismans (4 slots)</h3>"+S.eq.tal.map((k,i)=>`<div class="row"><div class="g"><select onchange="setEq('tal',${i},this.value)">${opts(["talisman"],k)}</select></div></div>`).join("")+`<p class="m">${Object.keys(S.own).length?"":"Nothing owned yet. Tick your items in the Inventory tab."}</p>`}
+
+/* Optimize */
+function budTxt(){const L=load(true),b=L.max*S.roll-L.used;$("bud").textContent=`Max load ${L.max.toFixed(1)} · weapons and talismans ${L.used.toFixed(1)} · armor budget ${b.toFixed(1)}`}
+function initOpt(){$("dt").innerHTML=DT.map((n,i)=>`<option value="${i}">${n}</option>`).join("");$("rs").innerHTML=RS.map((n,i)=>`<option value="${i}">${n}</option>`).join("");$("mode").value=S.mode;$("dt").value=S.dt;$("rs").value=S.rs;$("pw").value=S.pw;modeUI()}
+function modeUI(){S.mode=$("mode").value;$("dtw").style.display=S.mode=="type"?"":"none";$("rsw").style.display=S.mode=="status"?"":"none";save()}
+const sd=v=>-100*Math.log(1-Math.min(v,98)/100);
+function score(x){if(S.mode=="poise")return x.p;let s=S.mode=="type"?sd(x.d[S.dt]):S.mode=="phys"?(sd(x.d[0])+sd(x.d[1])+sd(x.d[2])+sd(x.d[3]))/4:x.r[S.rs];return s+S.pw*x.p}
+function run(){S.mode=$("mode").value;S.dt=+$("dt").value;S.rs=+$("rs").value;S.pw=parseFloat($("pw").value)||0;S.roll=+$("roll").value;save();
+ const L=load(true),bud=L.max*S.roll-L.used,W=Math.floor(bud*10),out=$("res"),own=k=>DB.filter(x=>x.k==k&&S.own[x.id]);
+ if(SK.every(k=>!own(k).length)){out.innerHTML='<p class="bad">Tick some armor pieces in the Inventory tab first.</p>';return}
+ if(W<0){out.innerHTML='<p class="bad">Your weapons and talismans already exceed the weight budget for this roll type.</p>';return}
+ let dp=new Float64Array(W+1);const ch=[];
+ SK.forEach(k=>{const its=own(k),nd=new Float64Array(W+1),c=new Int16Array(W+1).fill(-1),sc=its.map(score),un=its.map(x=>Math.round(x.w*10));
+  for(let w=0;w<=W;w++){let best=dp[w],bi=-1;for(let i=0;i<its.length;i++)if(un[i]<=w){const v=dp[w-un[i]]+sc[i];if(v>best){best=v;bi=i}}nd[w]=best;c[w]=bi}
+  ch.push([its,c,un]);dp=nd});
+ let w=W;const pick=[];for(let j=3;j>=0;j--){const[its,c,un]=ch[j],i=c[w];if(i>=0){pick[j]=its[i];w-=un[i]}else pick[j]=null}
+ window.PK=pick;const P=pick.filter(Boolean),tw=P.reduce((a,x)=>a+x.w,0),tot=tw+L.used;
+ const neg=DT.map((n,i)=>(1-P.reduce((a,x)=>a*(1-x.d[i]/100),1))*100),rs=RS.map((n,i)=>P.reduce((a,x)=>a+x.r[i],0)),po=P.reduce((a,x)=>a+x.p,0);
+ out.innerHTML=`<div class="card"><h3>Best set</h3>`+SK.map((k,j)=>`<div class="row"><div class="g"><small>${KN[k]}</small><b>${pick[j]?esc(pick[j].n):"— none —"}</b></div><small>${pick[j]?pick[j].w+" wt":""}</small></div>`).join("")+`<p>Armor weight <b>${tw.toFixed(1)}</b> of ${bud.toFixed(1)} budget<br>Total load <b>${tot.toFixed(1)}</b> / ${L.max.toFixed(1)} (${(tot/L.max*100).toFixed(1)}%)<br>Poise <b>${po.toFixed(1)}</b></p><button class="pri" onclick="useSet()">Equip this set</button></div><div class="card"><h3>Totals</h3><table>${DT.map((n,i)=>`<tr><td>${n} negation</td><td>${neg[i].toFixed(1)}%</td></tr>`).join("")}${RS.map((n,i)=>`<tr><td>${n}</td><td>${rs[i]}</td></tr>`).join("")}</table><small>Negation is combined piece by piece (multiplicatively), like the game does.</small></div>`}
+function useSet(){SK.forEach((k,j)=>{S.eq[k]=window.PK[j]?window.PK[j].id:null});save();$("res").insertAdjacentHTML("afterbegin",'<p class="ok">Set equipped. See the Character tab.</p>')}
+
+cats();initOpt();rChar();
+</script></body></html>

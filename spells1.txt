@@ -1,0 +1,69 @@
+SO|Adula's Moonblade|32,0,0|26|1|Sweeping slash followed by cold blade projectile|Dropped by Glintstone Dragon Adula who guards the Cathedral of Manus Celes at the Moonlight Altar
+SO|Ambush Shard|23,0,0|16|1|Strikes from behind with projectile fired from distance|Found on a corpse down some stairs in the Witchbane Ruins
+SO|Ancient Death Rancor|34,24,0|24|1|Summons horde of vengeful spirits that chase down foes|Dropped by a Death Rite Bird that appears just south of Gate Town North at night
+SO|Briars of Punishment|0,21,0|13|1|Wounds caster to unleash trail of bloodthorns|Found beneath a tree west of the bridge leading across the chasm northeast of Zamor Ruins
+SO|Briars of Sin|0,24,0|9|1|Summons thorns from a whorl of own blood|Dropped by a torch-bearing enemy outside an enemy encampment just north of Eastern Liurnia Lake Shore, accessible by traversing the rock bridge northwest of the Artist's Shack
+SO|Cannon of Haima|25,0,0|45|1|Lobs an explosive magic projectile in an arc|Found atop the Converted Fringe Tower
+SO|Carian Greatsword|24,0,0|16|1|Performs a sweeping slash using magical greatsword|Sold by Miriel, Pastor of Vows in the Church of Vows for 10,000 runes
+SO|Carian Phalanx|34,0,0|26|1|Forms a defensive arch of numerous magic glintblades|Sold by Seluvis for 12,000 runes at Seluvis's Rise, southeast of Ranni's Rise
+SO|Carian Piercer|27,0,0|23|1|Impales foes with magical greatsword|Dropped by a Teardrop Scarab northeast of the Main Caria Manor Gate, behind a few hand enemies
+SO|Carian Retaliation|17,0,0|8|1|Dispels enemy spells and retaliates with glintblades|Sold by Seluvis for 9,000 runes at Seluvis's Rise, southeast of Ranni's Rise
+SO|Carian Slicer|14,0,0|4|1|Performs swift sweeping slash using magical sword|Sold by Sorceress Sellen in Waypoint Ruins for 1,500 runes
+SO|Collapsing Stars|36,0,0|18|1|Pulls foes toward caster with gravity projectile volley|Found in a treasure chest in the middle of the Bloodrot water on the lower level of the War-Dead Catacombs' opening area
+SO|Comet|52,0,0|38|1|Fires a great magic comet|Hidden behind an illusory bookshelf in Academy of Raya Lucaria. After ascending both sets of stairs past the classroom, a bookshelf on the north side of the room will disappear when attacked.
+SO|Comet Azur|60,0,0|40|3|Fires a tremendous comet within a starry torrent|Received by speaking to the crystallized NPC at the Primeval Sorcerer Azur Site of Grace
+SO|Crystal Barrage|23,0,0|14|1|Fires a volley of glintstone crystal shards|Sold by Sorceress Sellen in Waypoint Ruins for 1,500 runes
+SO|Crystal Burst|18,0,0|14|1|Fires a burst of glintstone crystal shards|Dropped by the Demi-Human Queen in the Demi-Human Forest Ruins just west of Earthbore Cave
+SO|Crystal Release|41,0,0|38|1|Scours area with violent rain of crystal shards|Dropped by Crystallian bosses at the end of Academy Crystal Cave
+SO|Crystal Torrent|47,0,0|24|1|Creates crystal mass that fires stream of crystal shards|Dropped by the trio of crystal bosses at the end of Sellia Hideaway
+SO|Explosive Ghostflame|42,30,0|36|1|Causes ghostflame explosion that burns wide area|Dropped by a Death Rite Bird that appears at the end of the frozen river northwest of Ordina, Liturgical Town at night
+SO|Founding Rain of Stars|52,0,0|46|2|Releases a downpour of star rain for a while|Found in a treasure chest atop Heretical Rise south of Freezing Lake. Can be reached by approaching the tower from an invisible path to the north, illuminated by light mist.
+SO|Gavel of Haima|25,0,0|37|1|Attacks using a magic greathammer|Found atop the Converted Fringe Tower
+SO|Glintblade Phalanx|22,0,0|20|1|Forms a defensive arch of magic glintblades|Sold by Sorceress Sellen in Waypoint Ruins for 2,500 runes
+SO|Glintstone Arc|13,0,0|10|1|Fires a horizontally-widening magic arc|Astrologer class starting spell. Sold by Sorceress Sellen in Waypoint Ruins for 1,500 runes
+SO|Glintstone Cometshard|36,0,0|25|1|Fires a magic comet with a trailing tail|Sold by Sorceress Sellen in Waypoint Ruins for 1,500 runes after handing over the Conspectus Scroll
+SO|Glintstone Icecrag|15,0,0|12|1|Fires mass of cold magic from glintstone|Sold by Seluvis for 7,500 runes at Seluvis's Rise, southeast of Ranni's Rise
+SO|Glintstone Pebble|10,0,0|7|1|Fires magic projectiles from glintstone|Astrologer class starting spell. Sold by Sorceress Sellen in Waypoint Ruins for 1,000 runes
+SO|Glintstone Stars|12,0,0|14|1|Fires three shooting stars that pursue foes|Sold by Sorceress Sellen in Waypoint Ruins for 3,000 runes
+SO|Gravity Well|17,0,0|12|1|Pulls foes toward caster with gravity projectile|Dropped by a teleporting enemy in the catacombs of Raya Lucaria Academy
+SO|Great Glintstone Shard|16,0,0|12|1|Fires larger magic projectiles from glintstone|Sold by Sorceress Sellen in Waypoint Ruins for 2,000 runes
+SO|Great Oracular Bubble|25,0,18|16|1|Launches a large magic bubble|Dropped by a Teardrop Scarab found northwest of Worshippers' Woods at a higher elevation. Gotten to by taking the teleporter in the ruins south of Worshippers' Woods, and entering the dark building via the archway to the southwest.
+SO|Greatblade Phalanx|29,0,0|43|1|Forms a defensive arch of larger magic glintblades|Dropped by the Bols, Carian Knight boss found in the Cuckoo's Evergaol just north of Revenger's Shack
+SO|Loretta's Greatbow|26,0,0|32|1|Fires great arrow from a magic greatbow|Dropped by Royal Knight Loretta – the boss of Caria Manor
+SO|Loretta's Mastery|46,0,0|50|1|Fires four great arrows from magic greatbow at once|Dropped by Loretta, Knight of the Haligtree – boss of Miquella's Haligtree
+SO|Magic Downpour|15,0,0|25|1|Summon a magic mass that sprays projectiles over area|Dropped by the enemy NPC Preceptor Miriam who defends the Carian Study Hall
+SO|Magic Glintblade|14,0,0|12|1|Creates sigil that forms a projectile glintblade after delay|Prisoner class starting spell. Sold by Miriel, Pastor of Vows in the Church of Vows for 3,000 runes
+SO|Magma Shot|19,10,0|24|1|Fires lump of magma that explodes on contact|Received for completing the first Volcano Manor assassination sidequest
+SO|Meteorite|30,0,0|30|1|Calls small meteorites down from the sky|Dropped by the Alabaster Lord boss who's found at the Royal Grave Evergaol, east of the Behind Caria Manor Site of Grace
+SO|Meteorite of Astel|55,0,0|60|2|Calls a hail of small meteorites from the void|Dropped by Astel, Stars of Darkness – the boss of Yelough Anix Tunnel
+SO|Night Comet|38,0,0|32|1|Fires semi-invisible magic comet|Found in a treasure chest toward the middle of Sellia, Town of Sorcery in an alcove initially blocked off until lighting one of the three braziers
+SO|Night Shard|18,0,0|7|1|Swiftly fires semi-invisible magic projectile|Sold by Gowry at Gowry's Shack in Caelid for 4,000 runes after partially completing Millicent's questline
+SO|Oracle Bubbles|19,0,15|12|1|Launches several small magic bubbles|Dropped by a Teardrop Scarab found atop the bottom half of a statue east of the Siofra River Well Depths, accessible by scaling the beams on the roof of the adjacent ruins
+SO|Rancorcall|16,14,0|14|1|Summons vengeful spirits that chase down foes|Dropped by a Teardrop Scarab in the chasm beneath the Stormveil Castle courtyard. Can be dropped down to from the Liftside Chamber.
+SO|Ranni's Dark Moon|68,0,0|62|2|Incarnate a cold, dark moon and launch it at foes|Found in a treasure chest atop Chelona's Rise
+SO|Rennala's Full Moon|70,0,0|55|2|Incarnate a full moon and launch it at foes|Trade in the Remembrance of the Full Moon Queen received from defeating Rennala, Queen of the Full Moon to Enia at the Roundtable Hold.
+SO|Rock Blaster|21,0,0|30|1|Thrust staff into ground to emit a massive shockwave|Found in a treasure chest inside one of the wooden structures of Sellia Crystal Tunnel
+SO|Rock Sling|18,0,0|18|1|Summons rocks from the earth and sends it flying|Found in a treasure chest down some stairs on the western edge of the Street of Sages Ruins, due west of Inner Aeonia
+SO|Roiling Magma|21,12,0|32|1|Fires lump of magma that explodes after delay|Found in the ruins of the Hermit's Shack south of Seethewater Terminus on Mt. Gelmir
+SO|Rykard's Rancor|40,18,0|35|2|Releases searing spirits that repeatedly explode after delay|Trade in the Remembrance of the Blasphemous received from defeating Rykard, Lord of Blasphemy to Enia at the Roundtable Hold.
+SO|Shard Spiral|27,0,0|16|1|Fires twin spiraling projectiles|Sold by Sorceress Sellen for 8,000 runes after completing her sidequest
+SO|Shatter Earth|15,0,0|12|1|Thrust staff into ground to emit a shockwave|Found toward the bottom of the Raya Lucaria Crystal Tunnel, in a chamber prior to a lift that goes further downward and leads to the cave's boss
+SO|Shattering Crystal|38,0,0|32|1|Creates crystal mass that shatters in forward burst|Found on the second floor balcony of the Church of the Cuckoo in the Academy of Raya Lucaria, only accessible by dropping down through the windows from the rooftops
+SO|Star Shower|24,0,0|36|1|Fires six shooting stars that pursue|Sold by Sorceress Sellen in Waypoint Ruins for 10,000 runes after handing over the Conspectus Scroll
+SO|Stars of Ruin|43,0,0|50|1|Fires twelve dark shooting stars that pursue foes|Received by talking to an NPC in the depths of Sellia Hideaway behind a sealed door in its dark depths. To get the key, you must first get the Comet Azur spell and then speak to Sellen in the Waypoint Ruins Cellar who will hand the key over.
+SO|Swift Glintstone Shard|12,0,0|5|1|Swiftly fires magic projectiles from glintstone|Sold by Sorceress Sellen in Waypoint Ruins for 600 runes
+SO|Tibia's Summons|28,20,0|20|1|Summons Those Who Live in Death|Dropped by the Tibia Mariner boss who roams the waters of the Wyndham Ruins just southeast of the Wyndham Catacombs
+SO|Zamor Ice Storm|36,0,0|22|1|Thrust staff into ground to create freezing tornado|Found in the southeastern corner of the Zamor Ruins
+SS|Eternal Darkness|35,0,0|25|1|Creates dark space that draws in spells|Found in the cell of the Swamp Lookout Tower, just east of the Heart of Aeonia, guarded by a heavily wounded Bloodhound Knight
+SS|Fia's Mist|23,18,0|25|1|Releases a mist of death before caster|Received after defeating Fia's Champion boss in the Deeproot Depths
+SS|Freezing Mist|21,0,0|20|1|Releases cold mist before caster|Sold by Seluvis for 6,000 runes at Seluvis's Rise, southeast of Ranni's Rise
+SS|Frozen Armament|15,0,0|20|1|Enchants right-hand armament with frost|Dropped by a Teardrop Scarab that scurries around near the Behind the Caria Manor Site of Grace
+SS|Lucidity|17,0,0|10|1|Alleviates buildup of sleep and madness|Dropped by Preceptor Miriam after defeating her in the inverted Carian Study Hall
+SS|Night Maiden's Mist|14,0,0|20|1|Releases life-sapping silver mist before caster|Sold by Gowry at Gowry's Shack in Caelid for 5,000 runes after partially completing Millicent's questline
+SS|Scholar's Armament|12,0,0|25|1|Enchants right-hand armament with magic damage|Sold by Sorceress Sellen in Waypoint Ruins for 3,000 runes
+SS|Scholar's Shield|12,0,0|30|1|Enhances left-hand shield damage negation|Sold by Sorceress Sellen in Waypoint Ruins for 2,500 runes
+SS|Starlight|15,0,0|12|1|Creates star light to illuminate surroundings|Sold by Thops in Church of Irith, just southwest of the Lake-Facing Cliffs, for 2,500 runes
+SS|Terra Magicus|20,0,0|20|1|Raises the magic strength of those within the sigil|In a treasure chest found after defeating the Crystallian bosses at the end of Academy Crystal Cave, take the elevator up and climb to the top to find the chest
+SS|Thops's Barrier|18,0,0|7|1|Erect a magic forcefield to deflect spells|Found off of Thops in the Academy of Raya Lucaria graveyard near the gear lift after completing his questline
+SS|Unseen Blade|12,0,0|18|1|Makes right-hand armament completely invisible|Found atop Mirage Rise located west of the Bower of Bounty after solving its puzzle
+SS|Unseen Form|16,0,0|20|1|Makes the caster semi-invisible|Found atop Mirage Rise located west of the Bower of Bounty after solving its puzzle

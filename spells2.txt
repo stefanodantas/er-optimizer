@@ -1,0 +1,101 @@
+IO|Agheel's Flame|0,23,15|36|1|Spews flame breath of Agheel from above|Sold at the Cathedral of Dragon Communion for two Dragon Hearts
+IO|Ancient Dragons' Lightning Spear|0,32,0|42|1|Stabs with red lightning spear from above|Sold by Miriel, Pastor of Vows in the Church of Vows for 8,500 runes after handing over the Ancient Dragon Prayerbook
+IO|Ancient Dragons' Lightning Strike|0,26,0|36|1|Summons red lightning that spreads from impact|Sold by Miriel, Pastor of Vows in the Church of Vows for 10,000 runes after handing over the Ancient Dragon Prayerbook
+IO|Aspects of the Crucible: Breath|0,27,0|28|1|Creates throat pouch to spew fire while walking|Dropped by Tanith's Knight who invades you after attacking Tanith in the Rykard, Lord of Blasphemy boss chamber
+IO|Aspects of the Crucible: Horns|0,27,0|30|1|Creates shoulder horn to gore foes from low stance|Dropped by a Crucible Knight who defends an archway at the bottom of the western Stormveil Castle wall, gotten to by dropping down on the western side of the barrel-slinging bird wall, north of Rampart Tower
+IO|Aspects of the Crucible: Tail|0,27,0|32|1|Creates supple tail to sweep area before caster|Dropped by the boss Crucible Knight found in the Stormhill Evergaol which sits to the southwest of the Gatefront Site of Grace
+IO|Beast Claw|0,8,0|10|1|Creates beast claws that tear through the land|Received from Gurranq, Beast Clergyman in Bestial Sanctum after giving him your fifth Deathroot
+IO|Bestial Sling|0,10,0|7|1|Swiftly flings numerous sharp rock shards|Received from Gurranq, Beast Clergyman in Bestial Sanctum after giving him your second Deathroot
+IO|Black Blade|0,46,0|26|2|Black blade spinning slash that emits wave of light|Traded for the Remembrance of the Black Blade at the Roundtable Hold after defeating Maliketh, the Black Blade
+IO|Black Flame|0,20,0|18|1|Throws a ball of raging black fire|Sold by Brother Corhyn in the Roundtable Hold for 7,500 runes after handing over the Godskin Prayerbook
+IO|Black Flame Ritual|0,42,0|36|1|Summons circle of black flame pillars around caster|Dropped by the Godskin bosses at the end of Spiritcaller Cave
+IO|Bloodboon|0,14,17|15|1|Scatters bloodflame before caster to set area aflame|Traded for the Remembrance of the Blood Lord at the Roundtable Hold after defeating Mohg, Lord of Blood
+IO|Bloodflame Talons|0,13,15|18|1|Creates bloodflame lacerations that then explode|Dropped by Mohg, the Omen – the final boss of the Leyndell, Royal Capital Depths
+IO|Borealis's Mist|0,23,15|48|1|Spews icy breath of Borealis from above|Sold at the Cathedral of Dragon Communion for two Dragon Hearts
+IO|Burn, O Flame!|0,27,0|20|1|Raises a series of flame pillars around caster|Traded for the Remembrance of the Fire Giant at the Roundtable Hold after defeating Fire Giant
+IO|Catch Flame|0,8,0|10|1|Momentarily sparks flame from hand|Prophet class starting spell. Sold by Brother Corhyn in the Roundtable Hold for 600 runes
+IO|Death Lightning|0,47,0|46|2|Strikes surroundings with storm of death lightning|Traded for the Remembrance of the Lichdragon at the Roundtable Hold after defeating Lichdragon Fortissax
+IO|Discus of Light|13,13,0|11|1|Fires ring of light before the caster|Sold by Scribe Corhyn for 11,000 runes after progressing his sidequest
+IO|Dragonclaw|0,17,13|42|1|Channels dragon to rend foes with dragon claws|Sold at the Cathedral of Dragon Communion for one Dragon Heart
+IO|Dragonfire|0,15,12|28|1|Channels dragon to spew flame breath|Sold at the Cathedral of Dragon Communion for one Dragon Heart
+IO|Dragonice|0,15,12|36|1|Channels dragon to spew icy breath|Sold at the Cathedral of Dragon Communion for one Dragon Heart
+IO|Dragonmaw|0,24,16|62|1|Channels dragon to bite foes before caster|Sold at the Cathedral of Dragon Communion for one Dragon Heart
+IO|Ekzykes's Decay|0,23,15|48|1|Spews scarlet rot breath of Ekzykes from above|Sold at the Cathedral of Dragon Communion for two Dragon Hearts
+IO|Elden Stars|0,50,0|47|2|Creates a stream of golden shooting stars that assail the area|Found on a rocky ledge along the winding roots of Deeproot Depths. The ledge can be gotten to by following a branch into an ant-filled cave and onto the ledge.
+IO|Fire's Deadly Sin|0,19,0|26|1|Sets area and self ablaze with raging flames|Obtained for finishing the Flightless Bird painting
+IO|Flame of the Fell God|0,41,0|50|2|Summons raging fireball that explodes and sets the area ablaze|Dropped by the boss Adan, Thief of Fire found in the Malefactor's Evergaol just up the cliff from Liurnia Lake Shore
+IO|Flame Sling|0,10,0|11|1|Throws ball of raging fire|Sold by Brother Corhyn in the Roundtable Hold for 800 runes
+IO|Flame, Fall Upon Them|0,28,0|24|1|Hurls several balls of fire at once|Sold by Brother Corhyn in the Roundtable Hold for 10,000 runes after handing over the Giant's Prayerbook
+IO|Fortissax's Lightning Spear|0,46,0|64|1|Stabs from above with two red lightning spears in tandem|Traded for the Remembrance of the Lichdragon at the Roundtable Hold after defeating Lichdragon Fortissax
+IO|Frenzied Burst|0,22,0|24|1|Emits concentrated blast of yellow flame of frenzy from eyes|Dropped by a Teardrop Scarab just south of the Church of Inhibition, surrounded by frenzied rats
+IO|Frozen Lightning Spear|0,34,0|36|1|Stabs with ice lightning spear from above|Dropped by Dragonkin Soldier of Nokstella boss who sits in a pool of water in the northern end of Siofra River. Accessible by finding a teleporter in the ruins south of Worshippers' Woods
+IO|Gelmir's Fury|28,15,0|27|1|Covers area with surge of magma from the earth|Received after completing Recusant Bernahl's Volcano Manor assassination sidequest
+IO|Giantsflame Take Thee|0,30,0|32|2|Hurls massive ball of raging fire|Sold by Brother Corhyn in the Roundtable Hold for 13,000 runes after handing over the Giant's Prayerbook
+IO|Glintstone Breath|0,15,12|28|1|Channels dragon to spew magic breath|Sold at the Cathedral of Dragon Communion for one Dragon Heart
+IO|Gurranq's Beast Claw|0,15,0|21|1|Creates beast claws to rend surroundings with shockwaves|Received from Gurranq, Beast Clergyman in Bestial Sanctum after giving him an eighth Deathroot
+IO|Honed Bolt|0,24,0|12|1|Strikes foe with lightning bolt from above|Sold by Brother Corhyn in the Roundtable Hold for 7,000 runes after handing over the Dragon Cult Prayerbook
+IO|Lansseax's Glaive|0,40,0|35|1|Sweeps from above with red lightning glaive|Dropped by Ancient Dragon Lansseax boss who sits on the plateau southeast of the Sainted Hero's Grave
+IO|Lightning Spear|0,17,0|18|1|Hurls lightning spear before caster|Sold by Brother Corhyn in the Roundtable Hold for 6,000 runes after handing over the Dragon Cult Prayerbook
+IO|Lightning Strike|0,28,0|21|1|Summons lightning bolt that spreads from impact|Dropped by a Teardrop Scarab guarded by several bats in the canyon south of Morne Tunnel, accessible by scaling the tombstones on the cliffside
+IO|Litany of Proper Death|17,17,0|17|1|Creates image of Order to deal holy damage|Sold by D at the Roundtable Hold for 2,500 runes
+IO|Magma Breath|0,14,10|30|1|Channels wrym to spew magma breath|Sold at the Cathedral of Dragon Communion for one Dragon Heart
+IO|O, Flame!|0,16,0|16|1|Momentarily sparks roaring flame from hand|Sold by Brother Corhyn in the Roundtable Hold for 6,000 runes after handing over the Fire Monk's Prayerbook
+IO|Order's Blade|13,13,0|22|1|Enchanted right-hand armament with holy damage|Sold by D at the Roundtable Hold for 2,500 runes
+IO|Placidusax's Ruin|0,36,0|80|3|Spews golden breath of Dragonlord Placidusax|Traded for the Remembrance of the Dragonlord at the Roundtable Hold after defeating Dragonlord Placidusax
+IO|Radagon's Rings of Light|31,31,0|29|1|Creates golden ring of light to attack wide area|Sold by Brother Corhyn in the Roundtable Hold for 7,500 runes after handing over the Golden Order Principia
+IO|Rotten Breath|0,15,12|36|1|Channels dragon to spew scarlet rot breath|Sold at the Cathedral of Dragon Communion for one Dragon Heart
+IO|Scouring Black Flame|0,28,0|27|1|Sweeps area before caster with black flame|Dropped by Godskin Apostle, the boss of Dominula, Windmill Village
+IO|Smarag's Glintstone Breath|0,23,15|36|1|Spews magic breath of Glintstone Dragon Smarag from above|Sold at the Cathedral of Dragon Communion for two Dragon Hearts
+IO|Stone of Gurranq|0,13,0|15|1|Hurls a boulder before the caster|Received from Gurranq, Beast Clergyman in Bestial Sanctum after giving him a sixth Deathroot
+IO|Surge, O Flame!|0,9,0|1|1|Incinerates area before caster with stream of fire|Sold by Brother Corhyn in the Roundtable Hold for 5,500 runes after handing over the Fire Monk's Prayerbook
+IO|The Flame of Frenzy|0,16,0|16|1|Emits burst of yellow flame of frenzy from eyes|Found on a corpse in the Callu Baptismal Church found south of the Ailing Village Outskirts
+IO|Triple Rings of Light|23,23,0|23|1|Fires three rings of light before the caster|Found in a treasure chest behind a Stonesword Key gate just beneath the Prayer Room in Elphael, Brace of the Haligtree
+IO|Theodorix's Magma|0,21,14|45|1|Spews magma breath of Theodorix from above|Sold at the Cathedral of Dragon Communion for two Dragon Hearts
+IO|Unendurable Frenzy|0,31,0|42|1|Emits violent burst of yellow flame of frenzy from eyes|Found in a treasure chest down some steps in the center of Yelough Anix Ruins north of Yelough Anix Tunnel
+IO|Whirl, O Flame!|0,13,0|21|1|Sweeps area before caster with stream of fire|Dropped by a Teardrop Scarab that awaits along the paved path northeast of Rotview Balcony
+IS|Assassin's Approach|0,10,0|15|1|Silences footsteps, reduces fall damage/sound|Confessor class starting spell. Sold by Brother Corhyn in the Roundtable Hold for 2,000 runes after handing over the Assassin's Prayerbook
+IS|Bestial Constitution|0,9,0|10|1|Alleviates blood loss and frost buildup|Dropped by a Teardrop Scarab found on the cliff edge on the south end of Farum Greatbridge
+IS|Barrier of Gold|0,24,0|30|1|Greatly increases magic damage negation for self & allies|Dropped by an invisible Teardrop Scarab down some stairs and the elevator west of Erdtree Sanctuary
+IS|Bestial Vitality|0,12,0|18|1|Heals HP over a period of time|Received from Gurranq, Beast Clergyman in Bestial Sanctum after giving him your third Deathroot
+IS|Black Flame Blade|0,17,0|15|1|Enchants right-hand armament with black flame|Sold by Brother Corhyn in the Roundtable Hold for 6,000 runes after handing over the Godskin Prayerbook
+IS|Black Flame's Protection|0,30,0|30|1|Increases physical damage negation|Sold by Twin Maiden Husks at Roundtable Hold for 2,500 runes
+IS|Blessing of the Erdtree|0,38,0|60|1|Grants greater blessing to self and nearby allies|Found sitting on the draped stone directly in front of Queen's Bedchamber
+IS|Blessing's Boon|0,24,0|30|1|Grants blessing to self and nearby allies|Sold by Miriel, Pastor of Vows in the Church of Vows for 4,000 runes
+IS|Bloodflame Blade|0,12,10|20|1|Enchants right-hand armament with bloodflame|Dropped by a Teardrop Scarab found near Rose Church, north of the Folly on the Lake Site of Grace
+IS|Cure Poison|0,10,0|7|1|Alleviates poison buildup and cures poison|Sold by Brother Corhyn in the Roundtable Hold for 1,000 runes
+IS|Darkness|0,18,0|34|1|Creates area of darkness that conceals caster|Sold by Brother Corhyn in the Roundtable Hold for 3,500 runes after handing over the Assassin's Prayerbook
+IS|Divine Fortification|0,10,0|20|1|Increases holy damage negation|Dropped by a Teardrop Scarab sitting on the top of some ruins right next to the Tombsward Ruins, northeast of Tombsward Cave
+IS|Dragonbolt Blessing|0,21,0|20|1|Bolsters caster's body with lightning|Found in a treasure chest in the northeastern corner of Stormcaller Church which can be found south of Sainted Hero's Grave
+IS|Electrify Armament|0,15,0|27|1|Enchants right-hand armament with lightning damage|Sold by Brother Corhyn in the Roundtable Hold for 4,000 runes after handing over the Dragon Cult Prayerbook
+IS|Erdtree Heal|0,42,0|65|1|Vastly heals HP for self and nearby allies|Found at the Queen's Bedchamber in Leyndell, Capital of Ash
+IS|Flame Fortification|0,10,0|20|1|Increases fire damage negation|Sold by Brother Corhyn in the Roundtable Hold for 3,000 runes
+IS|Flame, Cleanse Me|0,12,0|14|1|Alleviates buildup & cures poison and scarlet rot|Found on a corpse in an enemy encampment south of the Church of Vows
+IS|Flame, Grant Me Strength|0,15,0|28|1|Raises physical and fire-affinity attack power|Found on a corpse sitting along the outside of Fort Gael, being guarded by two flamethrower cart enemies
+IS|Flame, Protect Me|0,24,0|30|1|Greatly increases fire damage negation|Found in the corner of the room sealed off by a Stonesword Key imp in the Giant-Conquering Hero's Grave
+IS|Golden Lightning Fortification|0,24,0|30|1|Greatly increases lightning resistance for self and allies|Dropped by a Teardrop Scarab south of the Dragon Temple Lift in Crumbling Farum Azula
+IS|Golden Vow|0,25,0|47|1|Increases attack and defense for self and allies|Found in the dilapidated Corpse-Stench Shack located at the end of the path northwest of the Bridge of Iniquity
+IS|Great Heal|0,15,0|45|1|Greatly heals HP for self and nearby allies|Sold by Scribe Corhyn for 9,000 runes after progressing his sidequest
+IS|Greyoll's Roar|0,28,17|75|2|Emits the roar of Elder Dragon Greyoll|Sold at the Cathedral of Dragon Communion for three Dragon Hearts
+IS|Heal|0,12,0|32|1|Heals HP for self and nearby allies|Prophet class starting spell. Sold by Brother Corhyn in the Roundtable Hold for 1,500 runes
+IS|Howl of Shabriri|0,33,0|21|1|Shrieks, building up madness in nearby foes|Found in a treasure chest halfway up the Frenzy-Flaming Tower, northeast of the Frenzied Flame Village Outskirts
+IS|Immutable Shield|19,19,0|15|1|Increases left-hand shield's affinity/ailment resistance|Sold by Scribe Corhyn for 13,000 runes after progressing his sidequest
+IS|Inescapable Frenzy|0,21,0|32|1|Latches onto foes to spread madness|Found while descending toward Frenzied Flame Proscription in the underground of Leyndell, Royal Capital
+IS|Law of Causality|29,0,0|22|1|Retaliates upon receiving a number of blows|Sold by Twin Maiden Husks at Roundtable Hold for 5,000 runes
+IS|Law of Regression|37,0,0|55|1|Heals all ailments and dispels all special effects|Sold by Brother Corhyn in the Roundtable Hold for 10,000 runes after handing over the Golden Order Principia
+IS|Lord's Aid|0,12,0|12|1|Alleviates poison/blood loss/sleep buildup for self/allies|Sold by Brother Corhyn in the Roundtable Hold for 2,500 runes after handing over the Two Fingers' Prayerbook
+IS|Lord's Divine Fortification|0,27,0|30|1|Greatly increases holy damage negation incl. allies|Sold by Twin Maiden Husks at Roundtable Hold for 3,500 runes
+IS|Lord's Heal|0,20,0|55|1|Massively heals HP for self and nearby allies|Sold by Brother Corhyn in the Roundtable Hold for 8,000 runes after handing over the Two Fingers' Prayerbook
+IS|Magic Fortification|0,10,0|20|1|Increases magic damage negation|Sold by Brother Corhyn in the Roundtable Hold for 3,500 runes
+IS|Noble Presence|0,26,0|20|1|Thrust out belly with gusto to unleash repelling shockwave|Dropped by Godskin Noble – the first boss of Volcano Manor
+IS|Order Healing|11,11,0|15|1|Alleviates death blight buildup|Dropped by the Teardrop Scarab on the southern edge of the Siofra Aqueduct
+IS|Pest Threads|0,11,0|19|1|Launches countless sticky threads before caster|Sold by Gowry at Gowry's Shack in Caelid for 7,500 runes after partially completing Millicent's questline
+IS|Poison Armament|0,10,0|15|1|Enchants right-hand armament with poison|Dropped by an invisible Teardrop Scarab that runs northeast of Inner Aeonia
+IS|Poison Mist|0,12,0|18|1|Releases poison mist before caster|Dropped by a Teardrop Scarab among the trees southeast of the Castle Morne Rampart
+IS|Protection of the Erdtree|0,35,0|30|1|Increases affinity damage negation for self & allies|Dropped by the Teardrop Scarab on some square-shaped ruins west of Windmill Village
+IS|Rejection|0,12,0|9|1|Produces a shockwave that pushes away foes|Sold by Brother Corhyn in the Roundtable Hold for 1,500 runes
+IS|Scarlet Aeonia|0,35,0|56|3|Creates giant flower that explodes with scarlet rot|Traded for the Remembrance of the Rot Goddess at the Roundtable Hold after defeating Malenia Blade of Miquella
+IS|Shadow Bait|0,13,0|15|1|Creates shadow that lures the aggression of foes of human build|Found on the other side of a metal gate southwest of the Underground Roadside. To get here, head west from that Underground Roadside Site of Grace, and traverse the pipes over to a ledge in the southwest, through an opening, and up some stairs.
+IS|Swarm of Flies|0,11,16|14|1|Releases a swarm of bloodflies before the caster|Found in a cavern along the eastern wall of Mohgwyn Palace, due north of the Palace Approach Ledge-Road
+IS|Urgent Heal|0,8,0|16|1|Heals a small amount of HP|Confessor starting spell. Sold by Brother Corhyn in the Roundtable Hold for 1,000 runes
+IS|Vyke's Dragonbolt|0,23,0|35|1|Bolsters right-hand armament & body with red lightning|Dropped by Roundtable Knight Vyke – the boss of Lord Contender's Evergaol due east of Whiteridge Road
+IS|Wrath of Gold|0,32,0|40|1|Produces golden shockwave that knocks back foes|Found in a treasure chest down some stairs of the ruins east of the Forest-Spanning Greatbridge
