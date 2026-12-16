@@ -1,0 +1,6 @@
+Build kit - Elden Ring Equipment Optimizer
+db.json + add_items.py  -> db_full.json / wc_full.json / wt_full.json  (base database + spells, cookbooks, new items)
+tpl.html + patch_tpl.py -> tpl2.html  (app template, patched)
+assemble.py             -> /mnt/user-data/outputs/elden_ring_armor_optimizer.html (template + data)
+PWA: index.html = app html + manifest/service-worker tags; bump VERSION in sw.js on every release.
+Inputs kept in /mnt/user-data/uploads: weapon-catalog.json, regulation-tables.json, tarnished-pack-weapons.json, xlsx files.
